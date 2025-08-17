@@ -20,3 +20,8 @@ Index(['pixel0', 'pixel1', 'pixel2', 'pixel3', 'pixel4', 'pixel5', 'pixel6',
        'pixel7', 'pixel8', 'pixel9'],
       dtype='object')
 ```
+# 步骤
+1. forward
+2. loss
+3. backward
+4. update parameters
